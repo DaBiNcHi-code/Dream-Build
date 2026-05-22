@@ -21,7 +21,7 @@
 Если видео не воспроизводится — подними локальный сервер:
 
 ```bash
-cd /Users/tretyakov/projects/tretyakov-downloads-full-stack-developer-telegram
+cd "/Users/tretyakov/projects/Dream Build"
 python3 -m http.server 8080
 ```
 
