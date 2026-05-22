@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dream Build — Строительная компания</title>
+  <meta name="description" content="Dream Build — современные строительные решения для домов и бизнеса.">
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#hero" class="logo">Dream Build</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#about">О компании</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="hero-video-wrap">
+      <video
+        class="hero-video"
+        id="heroVideo"
+        autoplay
+        muted
+        playsinline
+        aria-hidden="true"
+      >
+        <source src="static/videos/build-lending.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content container fade-in">
+      <p class="hero-brand">Dream Build</p>
+      <h1 class="hero-title">Строим будущее вместе</h1>
+      <p class="hero-subtitle">Современные строительные решения для домов и бизнеса</p>
+      <a href="#contacts" class="btn btn-primary">Связаться</a>
+    </div>
+  </section>
+
+  <main>
+    <section class="section services" id="services">
+      <div class="container">
+        <h2 class="section-title reveal">Услуги</h2>
+        <p class="section-lead reveal">Полный цикл работ — от проекта до сдачи объекта</p>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">🏠</div>
+            <h3>Строительство домов</h3>
+            <p>Частные дома и коттеджи под ключ с контролем качества на каждом этапе.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">🏢</div>
+            <h3>Коммерческие объекты</h3>
+            <p>Офисы, торговые и производственные помещения с учётом бизнес-задач.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">🔧</div>
+            <h3>Ремонт и реконструкция</h3>
+            <p>Обновление зданий, перепланировка и модернизация инженерных систем.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">✨</div>
+            <h3>Дизайн интерьера</h3>
+            <p>Функциональные и стильные интерьеры, согласованные с архитектурой.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about-inner">
+        <div class="about-text reveal">
+          <h2 class="section-title">О компании</h2>
+          <p>
+            <strong>Dream Build</strong> — строительная компания с многолетним опытом и сильной
+            командой инженеров, прорабов и дизайнеров. Мы берём на себя ответственность за сроки,
+            бюджет и качество, работаем прозрачно и сопровождаем клиента на всех этапах —
+            от сметы до сдачи объекта.
+          </p>
+          <p>
+            Нам доверяют частные заказчики и бизнес: мы строим надёжно, используем проверенные
+            материалы и современные технологии, чтобы ваш проект служил долгие годы.
+          </p>
+        </div>
+        <div class="about-stats reveal">
+          <div class="stat">
+            <span class="stat-number">12+</span>
+            <span class="stat-label">лет на рынке</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">200+</span>
+            <span class="stat-label">реализованных проектов</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">прозрачная смета</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contacts" id="contacts">
+      <div class="container contacts-inner">
+        <div class="contacts-info reveal">
+          <h2 class="section-title">Контакты</h2>
+          <p class="section-lead">Свяжитесь с нами — обсудим ваш проект</p>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">Телефон</span>
+              <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+            </li>
+            <li>
+              <span class="contact-label">Email</span>
+              <a href="mailto:info@dreambuild.ru">info@dreambuild.ru</a>
+            </li>
+            <li>
+              <span class="contact-label">Адрес</span>
+              <span>г. Москва, ул. Строителей, 15</span>
+            </li>
+          </ul>
+        </div>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Имя</label>
+            <input type="text" id="name" name="name" placeholder="Ваше имя" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="4" placeholder="Расскажите о проекте"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Отправить</button>
+          <p class="form-note" id="formNote" hidden>Спасибо! Мы свяжемся с вами в ближайшее время.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="logo">Dream Build</span>
+      <p>© 2026 Dream Build. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="static/js/main.js"></script>
+</body>
+</html>
